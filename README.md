@@ -4,7 +4,7 @@
 </p>
 
 <h1>Configuring Active Directory (On-Premises) Within Azure</h1>
-This outlines the implementation of on-premises Active Directory within Azure Virtual Machines.<br />
+Building Active Directory from scratch using real infrastructure and setting up user permissions, domains, network groups etc.<br />
 
 
 <!-- <h2>Video Demonstration</h2>
